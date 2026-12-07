@@ -99,7 +99,7 @@ SEO          Screaming Frog · Search Console · GA4
 ## Voluntariado y comunidad
 
 - **AMIT** (Asociación de Mujeres Investigadoras y Tecnólogas): miembro
-- **Technovation Girls**: jueza internacional y mentora (desde mayo de 2020)
+- **Technovation Girls**: jueza internacional (desde 2016) y mentora durante cuatro años en Technovation Madrid
 - **48in48 Global**: voluntaria técnica (desde mayo de 2020)
 - **Cibervoluntarios**: voluntaria digital (desde octubre de 2025)
 - **Colonias felinas CES**: voluntaria certificada (desde agosto de 2023)
